@@ -1,0 +1,34 @@
+# API keys and secrets — never commit these
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+.env
+src/.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+
+outputs/
+maps/
+reference_sample_do_not_copy/
+
+
+# Generated outputs — do not commit
+outputs/
+maps/
+
+# Reference sample from another project — do not commit
+reference_sample_do_not_copy/
+
+# Extra local env file if accidentally created inside src
+src/.env

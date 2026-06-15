@@ -1,0 +1,93 @@
+location_name,county_or_area,latitude,longitude
+Dallas Downtown,Dallas County,32.7767,-96.7970
+Dallas Uptown,Dallas County,32.8015,-96.8067
+Dallas North Preston,Dallas County,32.8730,-96.8015
+Dallas Oak Cliff,Dallas County,32.7292,-96.8190
+Dallas East,Dallas County,32.7640,-96.7200
+Garland,Dallas County,32.9126,-96.6389
+Mesquite,Dallas County,32.7668,-96.5992
+Irving,Dallas County,32.8140,-96.9489
+Grand Prairie,Dallas County,32.7460,-97.0133
+Duncanville,Dallas County,32.6529,-96.9083
+DeSoto,Dallas County,32.5896,-96.8572
+Cedar Hill,Dallas County,32.5882,-96.9561
+Lancaster,Dallas County,32.5921,-96.7561
+Farmers Branch,Dallas County,32.9268,-96.8797
+Carrollton South,Dallas County,32.9537,-96.8903
+Rowlett,Dallas County,32.9023,-96.5638
+Seagoville,Dallas County,32.6468,-96.5574
+Balch Springs,Dallas County,32.7229,-96.6255
+Highland Park,Dallas County,32.8310,-96.8001
+Sunnyvale,Dallas County,32.7960,-96.5574
+Hutchins,Dallas County,32.6424,-96.7124
+Glenn Heights,Dallas County,32.5457,-96.8572
+Fort Worth Downtown,Tarrant County,32.7555,-97.3308
+Fort Worth West,Tarrant County,32.7550,-97.4100
+Fort Worth North,Tarrant County,32.8268,-97.3308
+Fort Worth South,Tarrant County,32.6404,-97.3308
+Fort Worth East,Tarrant County,32.7550,-97.2390
+Arlington,Tarrant County,32.7357,-97.1081
+Haltom City,Tarrant County,32.7990,-97.2697
+North Richland Hills,Tarrant County,32.8343,-97.2289
+Euless,Tarrant County,32.8371,-97.0822
+Bedford,Tarrant County,32.8440,-97.1431
+Grapevine,Tarrant County,32.9343,-97.0781
+Colleyville,Tarrant County,32.8882,-97.1500
+Keller,Tarrant County,32.9343,-97.2289
+Mansfield,Tarrant County,32.5632,-97.1414
+Burleson,Tarrant County,32.5421,-97.3203
+Azle,Tarrant County,32.8960,-97.5436
+Crowley,Tarrant County,32.5793,-97.3621
+White Settlement,Tarrant County,32.7543,-97.4625
+Saginaw,Tarrant County,32.8604,-97.3636
+Benbrook,Tarrant County,32.6821,-97.4614
+Southlake,Tarrant County,32.9401,-97.1328
+Kennedale,Tarrant County,32.6471,-97.2236
+Plano Central,Collin County,33.0198,-96.6989
+Plano North,Collin County,33.0840,-96.6989
+McKinney,Collin County,33.1972,-96.6397
+Allen,Collin County,33.1032,-96.6706
+Frisco South,Collin County,33.1507,-96.8236
+Frisco North,Collin County,33.1834,-96.8236
+Murphy,Collin County,33.0148,-96.6114
+Wylie,Collin County,33.0151,-96.5388
+Sachse,Collin County,32.9760,-96.5886
+Melissa,Collin County,33.2857,-96.5699
+Princeton,Collin County,33.1807,-96.5010
+Celina,Collin County,33.3240,-96.7842
+Prosper,Collin County,33.2365,-96.8014
+Anna,Collin County,33.3490,-96.5477
+Lavon,Collin County,33.0240,-96.4416
+Denton,Denton County,33.2148,-97.1331
+Lewisville,Denton County,33.0462,-96.9942
+Flower Mound,Denton County,33.0145,-97.0964
+The Colony,Denton County,33.0881,-96.8814
+Little Elm,Denton County,33.1626,-96.9367
+Highland Village,Denton County,33.0921,-97.0567
+Corinth,Denton County,33.1393,-97.0628
+Argyle,Denton County,33.1204,-97.1753
+Roanoke,Denton County,33.0040,-97.2289
+Haslet,Denton County,32.9718,-97.3458
+Lake Dallas,Denton County,33.1168,-97.0178
+Pilot Point,Denton County,33.3962,-96.9614
+Sanger,Denton County,33.3673,-97.1703
+Trophy Club,Denton County,32.9940,-97.1803
+Rockwall,Rockwall County,32.9318,-96.4597
+Fate,Rockwall County,32.9393,-96.3827
+Heath,Rockwall County,32.8499,-96.4764
+Royse City,Rockwall County,32.9740,-96.3327
+Forney,Kaufman County,32.7482,-96.4705
+Terrell,Kaufman County,32.7357,-96.2752
+Kaufman,Kaufman County,32.5896,-96.3063
+Crandall,Kaufman County,32.6354,-96.4599
+Waxahachie,Ellis County,32.3860,-96.8475
+Midlothian,Ellis County,32.4818,-97.0061
+Red Oak,Ellis County,32.5179,-96.8061
+Ennis,Ellis County,32.3293,-96.6252
+Weatherford,Parker County,32.7596,-97.7975
+Aledo,Parker County,32.6982,-97.5961
+Willow Park,Parker County,32.7582,-97.6614
+Cleburne,Johnson County,32.3504,-97.3869
+Joshua,Johnson County,32.4604,-97.3925
+Decatur,Wise County,33.2343,-97.5828
+Bridgeport,Wise County,33.2154,-97.7575
