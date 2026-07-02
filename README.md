@@ -248,3 +248,18 @@ See `REFERENCES.md` for full citations.
 - Environmental Compound Risk is a project-defined decision rule, not an official
   EPA, NWS, NOAA, or CDC regulatory classification
 - This project is an independent implementation; it does not copy any reference project
+
+---
+
+## AI and Reference Use Disclosure
+
+- AI assistance was used during this project for planning, debugging, documentation
+  organization, and code refinement.
+- General environmental-health advisory workflow examples were reviewed for inspiration
+  during the design phase.
+- The DFW Environmental Health Risk Advisor was independently implemented.
+- The final project has its own DFW-focused data workflow, heat index calculation,
+  Environmental Compound Risk logic, Personalized Caution Level logic, Streamlit
+  interface, DFW sampling framework, maps, interpolation outputs, testing summary,
+  and documentation.
+- No external code or wording was copied directly into this project.

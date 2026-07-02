@@ -98,7 +98,44 @@ st.caption(
     "NWS Rothfusz equation (heat index)"
 )
 
+st.info(
+    "**Important:** This tool is for educational and demonstration purposes only. "
+    "It is not medical advice and is not an official EPA, NWS, NOAA, or CDC warning "
+    "product. The Environmental Compound Risk is a project-defined decision rule, not "
+    "an official regulatory index. During emergencies, severe air quality events, or "
+    "extreme heat events, consult official sources such as AirNow (airnow.gov), "
+    "NWS (weather.gov), or your local emergency management agency."
+)
+
 st.divider()
+
+with st.expander("What do these risk levels mean?"):
+    st.markdown(
+        "**AQI Category** follows the EPA/AirNow Air Quality Index scale. "
+        "Higher AQI values indicate greater concern for public health.\n\n"
+        "**Heat Risk** is based on the calculated heat index (apparent temperature), "
+        "mapped to NWS heat index thresholds.\n\n"
+        "**Environmental Compound Risk** is a project-defined index that combines "
+        "the AQI category and the heat risk level using a lookup table. "
+        "It reflects only current outdoor conditions and does not adjust for "
+        "individual health status or planned activity.\n\n"
+        "**Personalized Caution Level** starts from the Environmental Compound Risk "
+        "and adjusts upward based on your selected health profile and planned outdoor "
+        "activity. It does not change the official AQI category or heat-risk category — "
+        "it adjusts only your personal recommendation tier."
+    )
+
+with st.expander("Data sources used"):
+    st.markdown(
+        "- **Air quality:** EPA AirNow API — real-time AQI, category, and dominant "
+        "pollutant from the nearest monitoring station (https://docs.airnowapi.org/)\n"
+        "- **Temperature and humidity:** Open-Meteo — current temperature (°F) and "
+        "relative humidity (https://open-meteo.com/)\n"
+        "- **Geocoding:** Nominatim via geopy — city names, ZIP codes, street addresses, "
+        "and landmarks (https://nominatim.org/)\n"
+        "- **Heat index formula:** NWS Rothfusz regression equation "
+        "(https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml)"
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -337,6 +374,17 @@ if run:
     with scol1:
         if report_path:
             st.success(f"Report saved: `{os.path.basename(report_path)}`")
+            try:
+                with open(report_path, "r", encoding="utf-8") as _rf:
+                    _report_text = _rf.read()
+                st.download_button(
+                    label="Download text report",
+                    data=_report_text,
+                    file_name=os.path.basename(report_path),
+                    mime="text/plain",
+                )
+            except Exception:
+                pass
         else:
             st.warning("Text report could not be saved.")
     with scol2:
